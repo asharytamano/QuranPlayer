@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="Assets\Audio\*.mp3">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Remove="Assets\Data\surah_audio_index.json" />
+	  <None Remove="Assets\Fonts\TrajanPro-Bold.otf" />
+	  <None Remove="Assets\Fonts\TrajanPro-Regular.ttf" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Content Include="Assets\Data\surah_audio_index.json">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </Content>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="Assets\Audio\" />
+	  <Folder Include="Assets\Images\" />
+	  <Folder Include="Views\" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="NAudio" Version="2.2.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Resource Include="Assets\Fonts\TrajanPro-Bold.otf" />
+	  <Resource Include="Assets\Fonts\TrajanPro-Regular.ttf" />
+	</ItemGroup>
+
+</Project>
+
